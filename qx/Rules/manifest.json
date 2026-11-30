@@ -2,105 +2,9 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "00c58d2205eaa5990a365f2c19460d50fe3421a4"
+    "headSha": "69bec43fd67cc8af1cfe027f435f77a3adbb7c8a"
   },
   "files": {
-    "reject-drop": {
-      "source": "non_ip/reject-drop.conf",
-      "contentHash": "8-tP-tZx1gxM9UU-KU5ADxzy4lAFyqkCWUk_yP78uvY",
-      "upstreamUpdated": "2026-11-04T07:38:37.359Z",
-      "rules": 31,
-      "dropped": {}
-    },
-    "reject": {
-      "source": "non_ip/reject.conf",
-      "contentHash": "INrGk-ezCTScFnqNxL7XBzfCDbushJo09K91o1iOpjc",
-      "upstreamUpdated": "2026-10-23T10:38:06.139Z",
-      "rules": 370,
-      "dropped": {
-        "url-regex": 3
-      }
-    },
-    "reject-no-drop": {
-      "source": "non_ip/reject-no-drop.conf",
-      "contentHash": "124mXAwCOn0RJq0Psx6DxcV-dpZqJjo0s50kTQ_t0Xo",
-      "upstreamUpdated": "2026-08-30T07:31:52.265Z",
-      "rules": 44,
-      "dropped": {
-        "logic": 1
-      }
-    },
-    "sogouinput": {
-      "source": "non_ip/sogouinput.conf",
-      "contentHash": "sONBbCq9K1oAt_qZTCxXcfzJULX8xQkT44MbiKyNDs0",
-      "upstreamUpdated": "2026-08-05T12:33:04.436Z",
-      "rules": 9,
-      "dropped": {
-        "user-agent": 2,
-        "process-name": 3
-      }
-    },
-    "cdn-domainset": {
-      "source": "domainset/cdn.conf",
-      "contentHash": "cbzEpISkbHDVxTboK9S7as9iLAAHbyeiXjhcaNuU3mk",
-      "upstreamUpdated": "2026-11-27T12:05:50.057Z",
-      "rules": 4696,
-      "dropped": {}
-    },
-    "cdn": {
-      "source": "non_ip/cdn.conf",
-      "contentHash": "2-A-ua7q9c1-wq44SGiChuwVtDSUsjXRsN7wZJVQiU4",
-      "upstreamUpdated": "2026-10-23T06:28:09.042Z",
-      "rules": 85,
-      "dropped": {}
-    },
-    "stream": {
-      "source": "non_ip/stream.conf",
-      "contentHash": "zUz1VG1GEGDNA7O_peH1kT11FMk5EfMyBg-nwRQGpoE",
-      "upstreamUpdated": "2026-08-05T12:33:03.807Z",
-      "rules": 272,
-      "dropped": {
-        "user-agent": 49,
-        "process-name": 14
-      }
-    },
-    "ip-stream": {
-      "source": "ip/stream.conf",
-      "contentHash": "5KP69tA3ZiWzJLoVRbQzN3Nl5Aq80EEPLEmrcuKwTEk",
-      "upstreamUpdated": "2026-08-05T12:33:03.807Z",
-      "rules": 19,
-      "dropped": {}
-    },
-    "ai": {
-      "source": "non_ip/ai.conf",
-      "contentHash": "dSlXwZsjF_o_jUAVY7S9A5LLP6WA4pRLpY4_HYD3qlY",
-      "upstreamUpdated": "2026-11-27T12:05:49.767Z",
-      "rules": 58,
-      "dropped": {
-        "url-regex": 1
-      }
-    },
-    "apple-intelligence": {
-      "source": "non_ip/apple_intelligence.conf",
-      "contentHash": "mM7ABwLpXn1--ksvD1oM7ChSbu1LyTRYRKRZhT-up34",
-      "upstreamUpdated": "2026-08-05T12:33:04.404Z",
-      "rules": 5,
-      "dropped": {}
-    },
-    "ip-ai": {
-      "source": "ip/ai.conf",
-      "contentHash": "bgNxuADFvgTTjEYqxKmIYJzjrS7stJB4_eFVv73K9XA",
-      "upstreamUpdated": "2026-11-25T01:24:44.068Z",
-      "rules": 443,
-      "dropped": {}
-    },
-    "telegram": {
-      "source": "non_ip/telegram.conf",
-      "contentHash": "N5Chi4AVgtC3LLLZlmGjDDDOXFQFBqND031e-y63yX8",
-      "upstreamUpdated": "2026-08-05T12:33:04.439Z",
-      "rules": 14,
-      "dropped": {}
-    },
     "ip-telegram": {
       "source": "ip/telegram.conf",
       "contentHash": "m4nwfeQVBUEMqFes8QCpK8lYP_bF0GXmWzqjOTXMHZs",
@@ -108,91 +12,208 @@
       "rules": 14,
       "dropped": {}
     },
+    "reject-drop": {
+      "source": "non_ip/reject-drop.conf",
+      "contentHash": "KGmEtnALoQGMXZq9x4SIWUZO2VpEFxZeuE_W3TE-8K8",
+      "upstreamUpdated": "2026-11-30T11:18:09.441Z",
+      "rules": 31,
+      "dropped": {}
+    },
+    "reject-domainset": {
+      "source": "domainset/reject.conf",
+      "contentHash": "OviTE5CbnOCavH7R09BmX4rqEO1-F498Ck-bvfkvHYc",
+      "upstreamUpdated": "2026-11-30T11:18:09.177Z",
+      "rules": 145967,
+      "dropped": {}
+    },
+    "reject": {
+      "source": "non_ip/reject.conf",
+      "contentHash": "_kRj96_KQpeFvDnPGAmWiv60VZlVT3cUjmJ1oK5-jQ0",
+      "upstreamUpdated": "2026-11-30T11:18:09.178Z",
+      "rules": 370,
+      "dropped": {
+        "url-regex": 3
+      }
+    },
+    "reject-no-drop": {
+      "source": "non_ip/reject-no-drop.conf",
+      "contentHash": "WiqhFHU1LfJ6f2ICq0FrAiJKbIFl7oz8Fnq6U0qD_S4",
+      "upstreamUpdated": "2026-11-30T09:44:05.925Z",
+      "rules": 45,
+      "dropped": {
+        "logic": 1
+      }
+    },
+    "sogouinput": {
+      "source": "non_ip/sogouinput.conf",
+      "contentHash": "rLWxlQN11qhSpzlyfZhFWNPaASwxV-PYv41BPBbgO_k",
+      "upstreamUpdated": "2026-11-30T09:44:05.934Z",
+      "rules": 10,
+      "dropped": {
+        "user-agent": 2,
+        "process-name": 3
+      }
+    },
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "fp4uJPq3UquwuNaJNnA015B0K5OI_Ti7yZ44Lb4h9t8",
+      "upstreamUpdated": "2026-11-30T11:18:09.180Z",
+      "rules": 3516,
+      "dropped": {}
+    },
+    "cdn-domainset": {
+      "source": "domainset/cdn.conf",
+      "contentHash": "JtE6SyQAWqQYbIPRMWpbraKVACmFjDisyIDYPB2W-M4",
+      "upstreamUpdated": "2026-11-30T09:44:06.120Z",
+      "rules": 4697,
+      "dropped": {}
+    },
+    "cdn": {
+      "source": "non_ip/cdn.conf",
+      "contentHash": "7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y",
+      "upstreamUpdated": "2026-11-30T09:44:05.913Z",
+      "rules": 86,
+      "dropped": {}
+    },
+    "stream": {
+      "source": "non_ip/stream.conf",
+      "contentHash": "lM7KlfVZFV1vvG55vt6WoLvq5NscabKNatDSEpQF7V8",
+      "upstreamUpdated": "2026-11-30T09:44:05.577Z",
+      "rules": 273,
+      "dropped": {
+        "user-agent": 49,
+        "process-name": 14
+      }
+    },
+    "ip-stream": {
+      "source": "ip/stream.conf",
+      "contentHash": "3NDqPj2bLfD4G1cHprfJZZNgtOfhZ0cCBjmlcPHToWs",
+      "upstreamUpdated": "2026-11-30T09:44:05.577Z",
+      "rules": 20,
+      "dropped": {}
+    },
+    "ai": {
+      "source": "non_ip/ai.conf",
+      "contentHash": "mlASt2M64Fm0FnXsUziktXyyP2S5pp270dEw5kfQ7gM",
+      "upstreamUpdated": "2026-11-30T09:44:05.908Z",
+      "rules": 60,
+      "dropped": {
+        "url-regex": 1
+      }
+    },
+    "apple-intelligence": {
+      "source": "non_ip/apple_intelligence.conf",
+      "contentHash": "ZWtO5VCCTSNOslFb0gEHPRpEJ2dXtrpHIfcSr9rirew",
+      "upstreamUpdated": "2026-11-30T09:44:05.910Z",
+      "rules": 6,
+      "dropped": {}
+    },
+    "ip-ai": {
+      "source": "ip/ai.conf",
+      "contentHash": "Xh_OFZSaGvs80tbB3vZ3dzn0d9T32yUvQ-JAJxJu8JE",
+      "upstreamUpdated": "2026-11-30T09:44:06.049Z",
+      "rules": 444,
+      "dropped": {}
+    },
+    "telegram": {
+      "source": "non_ip/telegram.conf",
+      "contentHash": "TMYuomGy8dWdWy6zeoPA_VOiQ4tkDMEas0T9jt6fYA4",
+      "upstreamUpdated": "2026-11-30T09:44:05.935Z",
+      "rules": 15,
+      "dropped": {}
+    },
     "apple-cdn-domainset": {
       "source": "domainset/apple_cdn.conf",
-      "contentHash": "pUX5ClynVnEYl9Bkv3QcQDuTNLL3yukqR1X-QKxNNpg",
-      "upstreamUpdated": "2026-08-26T17:57:49.006Z",
-      "rules": 159,
+      "contentHash": "hVhKyHodrEv66gVcQDBuONnfIuS7zOH6RGXldH8gE7E",
+      "upstreamUpdated": "2026-11-30T09:44:06.044Z",
+      "rules": 160,
       "dropped": {}
     },
     "apple-services": {
       "source": "non_ip/apple_services.conf",
-      "contentHash": "D1NZxJ0P8otGR-pmWun3-MR6MHrTyyNdXdnytT_bmcg",
-      "upstreamUpdated": "2026-08-05T12:33:04.405Z",
-      "rules": 17,
+      "contentHash": "aaJMws16DyfHUCy6u42u0vR_BVZ0Kkh64eYNXSwXiBI",
+      "upstreamUpdated": "2026-11-30T09:44:05.911Z",
+      "rules": 18,
       "dropped": {
         "process-name": 8
       }
     },
     "apple-cn": {
       "source": "non_ip/apple_cn.conf",
-      "contentHash": "X8kc8kYRsrmysFRnzFpY5Aw2PsmE-xu8_9PdEFl0RFk",
-      "upstreamUpdated": "2026-08-05T12:33:04.400Z",
-      "rules": 9,
+      "contentHash": "4veh_rIT9jSYhGLMa4TO05QRJ-pSlsqqH0CyaYi1Cyc",
+      "upstreamUpdated": "2026-11-30T09:44:05.910Z",
+      "rules": 10,
       "dropped": {}
     },
     "microsoft-cdn": {
       "source": "non_ip/microsoft_cdn.conf",
-      "contentHash": "K4RzL6JCO8505qjgAo7UXMOgd0_ar8hN8OC2pLZUhX0",
-      "upstreamUpdated": "2026-10-15T09:44:20.301Z",
-      "rules": 50,
+      "contentHash": "eq8M8Ve0COOUX7jpzn9cRAaf-9SuYeV6DFpMYqlMr3g",
+      "upstreamUpdated": "2026-11-30T09:44:07.098Z",
+      "rules": 51,
       "dropped": {
         "url-regex": 2
       }
     },
     "microsoft": {
       "source": "non_ip/microsoft.conf",
-      "contentHash": "TlRZX95xyWI49Tb2ygU_MHYt2KnmC63VK2RX27P-yFw",
-      "upstreamUpdated": "2026-08-05T12:33:04.409Z",
-      "rules": 83,
+      "contentHash": "kpSt12MIFqghX5WQb3ku1xCZJ8-GzY6wctcqQscixWM",
+      "upstreamUpdated": "2026-11-30T09:44:05.916Z",
+      "rules": 84,
       "dropped": {}
     },
     "neteasemusic": {
       "source": "non_ip/neteasemusic.conf",
-      "contentHash": "ENn2cYM3OsxN_KwEr498kSw6AxuL-ibfKIShjBVdSUo",
-      "upstreamUpdated": "2026-08-05T12:33:04.421Z",
-      "rules": 2,
+      "contentHash": "9AAzmCywAmgKGiSqhf7zOiV0i1iqOGTPVMRjG_tGdIQ",
+      "upstreamUpdated": "2026-11-30T09:44:05.923Z",
+      "rules": 3,
       "dropped": {
         "user-agent": 2
       }
     },
     "ip-neteasemusic": {
       "source": "ip/neteasemusic.conf",
-      "contentHash": "wrKkG7f_hRUDQTxJO-TnebGpuxm3eoV9-MPlcdmwuTc",
-      "upstreamUpdated": "2026-08-05T12:33:04.397Z",
-      "rules": 17,
+      "contentHash": "EANdlLdTCKtW7iEwq-A53YvWTujAB4_6LORifAYu37s",
+      "upstreamUpdated": "2026-11-30T09:44:05.907Z",
+      "rules": 18,
+      "dropped": {}
+    },
+    "download-domainset": {
+      "source": "domainset/download.conf",
+      "contentHash": "j-Q8U0Wv8jJ0Y792LYAVO4pgfRJh520z42QJMEZU140",
+      "upstreamUpdated": "2026-11-30T09:44:06.121Z",
+      "rules": 1969,
       "dropped": {}
     },
     "download": {
       "source": "non_ip/download.conf",
-      "contentHash": "Yl6ZX6RG9FLOB_BLmHsFfEIamzPZ6LaflomfWznqQkY",
-      "upstreamUpdated": "2026-08-05T12:33:04.408Z",
-      "rules": 9,
+      "contentHash": "fDVJdCjMwVctliFmfI5BfNuwNtrPNgI2n0kMZ8RFdHk",
+      "upstreamUpdated": "2026-11-30T09:44:05.915Z",
+      "rules": 10,
       "dropped": {
         "url-regex": 1
       }
     },
     "lan": {
       "source": "non_ip/lan.conf",
-      "contentHash": "wwd8KNRkyOkoZafVWZ8ujSXwLXKWA1-mfAtFs-3Jnkk",
-      "upstreamUpdated": "2026-08-05T12:33:04.538Z",
-      "rules": 49,
+      "contentHash": "nVpX_h0nIyzL5MsuCF2i1KBR5cvjteT_PmImAu9CVzk",
+      "upstreamUpdated": "2026-11-30T09:44:05.973Z",
+      "rules": 50,
       "dropped": {}
     },
     "domestic": {
       "source": "non_ip/domestic.conf",
-      "contentHash": "N_pdVXp8iyfQrUnc5h51pGhpsRxOaznwpIfGTXJ5iAY",
-      "upstreamUpdated": "2026-11-13T09:34:28.808Z",
-      "rules": 872,
+      "contentHash": "ZLykE6Hjpu7zGfZCQzo25eWkRFvvPX-niwvZcjqoJk0",
+      "upstreamUpdated": "2026-11-30T09:44:05.969Z",
+      "rules": 873,
       "dropped": {
         "user-agent": 3
       }
     },
     "direct": {
       "source": "non_ip/direct.conf",
-      "contentHash": "cHGPw28cUlHeJPPagi8Xu_fFZ8zOSPij9yiiZy5La3M",
-      "upstreamUpdated": "2026-08-29T18:37:13.404Z",
-      "rules": 182,
+      "contentHash": "k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU",
+      "upstreamUpdated": "2026-11-30T09:44:05.969Z",
+      "rules": 183,
       "dropped": {
         "user-agent": 1,
         "process-name": 36
@@ -200,46 +221,25 @@
     },
     "global": {
       "source": "non_ip/global.conf",
-      "contentHash": "YHGpTn9t9tvWQMj8keK8ibhbMiBE1QsH5esYt-Sx3Ik",
-      "upstreamUpdated": "2026-10-30T12:53:49.104Z",
-      "rules": 1275,
+      "contentHash": "7vp0Dy38l6se9cIr8Ncv4GJlY2a4yDyeqdONz0J4CWs",
+      "upstreamUpdated": "2026-11-30T09:44:05.749Z",
+      "rules": 1276,
       "dropped": {
         "user-agent": 1
       }
     },
-    "ip-domestic": {
-      "source": "ip/domestic.conf",
-      "contentHash": "MtVGNUmHRxFWknlTrfbeedjKU1N8e17g1u26PWcFVAU",
-      "upstreamUpdated": "2026-08-05T12:33:04.393Z",
-      "rules": 2,
-      "dropped": {}
-    },
-    "reject-domainset": {
-      "source": "domainset/reject.conf",
-      "contentHash": "CV7wxwnttnRtYdbg3itYIySclxZ8jNMPOp45juzEKyI",
-      "upstreamUpdated": "2026-11-28T10:10:52.020Z",
-      "rules": 146110,
-      "dropped": {}
-    },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "Qsr5WYWzZhNfpFM8iPX5xW7MQjnVLDyGtsiDm50vlfc",
-      "upstreamUpdated": "2026-11-28T00:31:55.950Z",
-      "rules": 3515,
-      "dropped": {}
-    },
-    "download-domainset": {
-      "source": "domainset/download.conf",
-      "contentHash": "0JD2_ZMip6fU_HUu8Lz99OPLNRhajY_dSGJGB_g2mBw",
-      "upstreamUpdated": "2026-11-28T10:10:52.699Z",
-      "rules": 1968,
-      "dropped": {}
-    },
     "ip-reject": {
       "source": "ip/reject.conf",
-      "contentHash": "X3GHs8axF4ZOY49ZxXgr--T3Go4TBuek04oCOjx5IAo",
-      "upstreamUpdated": "2026-11-28T10:10:52.020Z",
-      "rules": 777,
+      "contentHash": "82puZTB4ZzUoaF5SCfvj-RgbLUPz4RpG7uDooyBRRAM",
+      "upstreamUpdated": "2026-11-30T09:44:05.565Z",
+      "rules": 778,
+      "dropped": {}
+    },
+    "ip-domestic": {
+      "source": "ip/domestic.conf",
+      "contentHash": "bc7gKQc84D8WEt28MZZXYQ9yvlnKIUJ3JnXpt1iuayE",
+      "upstreamUpdated": "2026-11-30T09:44:05.905Z",
+      "rules": 3,
       "dropped": {}
     }
   }
