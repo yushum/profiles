@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "bd00f4023f142526e41263e25b8d0c1d4d2ea30b"
+    "headSha": "064d26adb4b17d25081c16bbfbf0b685e18fa3ad"
   },
   "files": {
     "reject-drop": {
@@ -39,13 +39,6 @@
         "user-agent": 2,
         "process-name": 3
       }
-    },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "fp4uJPq3UquwuNaJNnA015B0K5OI_Ti7yZ44Lb4h9t8",
-      "upstreamUpdated": "2026-11-30T11:18:09.180Z",
-      "rules": 3516,
-      "dropped": {}
     },
     "cdn": {
       "source": "non_ip/cdn.conf",
@@ -85,13 +78,6 @@
       "contentHash": "ZWtO5VCCTSNOslFb0gEHPRpEJ2dXtrpHIfcSr9rirew",
       "upstreamUpdated": "2026-11-30T09:44:05.910Z",
       "rules": 6,
-      "dropped": {}
-    },
-    "ip-ai": {
-      "source": "ip/ai.conf",
-      "contentHash": "Xh_OFZSaGvs80tbB3vZ3dzn0d9T32yUvQ-JAJxJu8JE",
-      "upstreamUpdated": "2026-11-30T09:44:06.049Z",
-      "rules": 444,
       "dropped": {}
     },
     "telegram": {
@@ -163,6 +149,13 @@
       "rules": 18,
       "dropped": {}
     },
+    "download-domainset": {
+      "source": "domainset/download.conf",
+      "contentHash": "znCQ1QYgoT1KcUng9uM8xyKh5TfmcDUpJpUyfhI37rE",
+      "upstreamUpdated": "2026-12-01T14:04:21.547Z",
+      "rules": 1971,
+      "dropped": {}
+    },
     "download": {
       "source": "non_ip/download.conf",
       "contentHash": "fDVJdCjMwVctliFmfI5BfNuwNtrPNgI2n0kMZ8RFdHk",
@@ -198,14 +191,12 @@
         "process-name": 36
       }
     },
-    "global": {
-      "source": "non_ip/global.conf",
-      "contentHash": "RyZBdJyrQVVbwNG94WyducurJ6P3Q2k2DBXayFTuNbc",
-      "upstreamUpdated": "2026-11-30T13:39:50.116Z",
-      "rules": 1277,
-      "dropped": {
-        "user-agent": 1
-      }
+    "ip-reject": {
+      "source": "ip/reject.conf",
+      "contentHash": "G3cr-4YOivKk4edeIWTPcvhVlXanDacxF-bFLx8KHZ4",
+      "upstreamUpdated": "2026-12-01T06:28:30.300Z",
+      "rules": 779,
+      "dropped": {}
     },
     "ip-domestic": {
       "source": "ip/domestic.conf",
@@ -216,31 +207,40 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "3IRmC9CjT3aqcsBMYoUps5kPVPEMZms8UUR-AR0xbVU",
-      "upstreamUpdated": "2026-12-01T14:04:20.980Z",
-      "rules": 148971,
+      "contentHash": "ptaI3PqpW36UYzwwA67QIjNrh9I5pn4GevnaB_qgdos",
+      "upstreamUpdated": "2026-12-02T14:24:52.915Z",
+      "rules": 149143,
+      "dropped": {}
+    },
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "x3Ao3HdJfJcHkb2O_uW5oI8fM4cE81LanpCvTkYt1uM",
+      "upstreamUpdated": "2026-12-02T11:55:11.296Z",
+      "rules": 3519,
       "dropped": {}
     },
     "cdn-domainset": {
       "source": "domainset/cdn.conf",
-      "contentHash": "Ku91PyJkYZInoOOdFqSZ8D7GhaGtNG839AbvmDWqJgM",
-      "upstreamUpdated": "2026-12-01T14:04:21.546Z",
-      "rules": 4698,
+      "contentHash": "lXtBEOA45zhzizTcqu4mXnm-kuj9qZpjCRXWOYTrAvQ",
+      "upstreamUpdated": "2026-12-02T05:29:19.412Z",
+      "rules": 4699,
       "dropped": {}
     },
-    "download-domainset": {
-      "source": "domainset/download.conf",
-      "contentHash": "znCQ1QYgoT1KcUng9uM8xyKh5TfmcDUpJpUyfhI37rE",
-      "upstreamUpdated": "2026-12-01T14:04:21.547Z",
-      "rules": 1971,
+    "ip-ai": {
+      "source": "ip/ai.conf",
+      "contentHash": "5JHecJUR5gKMoTfjXOVEFQ0XxR8YjheZGymGZ5hiObQ",
+      "upstreamUpdated": "2026-12-02T05:29:18.721Z",
+      "rules": 575,
       "dropped": {}
     },
-    "ip-reject": {
-      "source": "ip/reject.conf",
-      "contentHash": "G3cr-4YOivKk4edeIWTPcvhVlXanDacxF-bFLx8KHZ4",
-      "upstreamUpdated": "2026-12-01T06:28:30.300Z",
-      "rules": 779,
-      "dropped": {}
+    "global": {
+      "source": "non_ip/global.conf",
+      "contentHash": "Gq5jCYegEGMGiTthjhp46EDHW52wcVagt1epDOImJf0",
+      "upstreamUpdated": "2026-12-02T05:29:18.338Z",
+      "rules": 1278,
+      "dropped": {
+        "user-agent": 1
+      }
     }
   }
 }
