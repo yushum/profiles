@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "2bf4e2d7d261bfd10aa52a577920e017de73699c"
+    "headSha": "c97e891240dc50787c7faf95c95812cf214d4381"
   },
   "files": {
     "reject-drop": {
@@ -193,6 +193,15 @@
       "rules": 50,
       "dropped": {}
     },
+    "domestic": {
+      "source": "non_ip/domestic.conf",
+      "contentHash": "feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw",
+      "upstreamUpdated": "2026-12-03T09:04:02.344Z",
+      "rules": 876,
+      "dropped": {
+        "user-agent": 3
+      }
+    },
     "direct": {
       "source": "non_ip/direct.conf",
       "contentHash": "k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU",
@@ -228,19 +237,10 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "-DHyAf3QCwcilg66vO8nFmQiRdvWddxHXzgZUhIy6rM",
-      "upstreamUpdated": "2026-12-03T18:48:00.806Z",
-      "rules": 149069,
+      "contentHash": "LxuD4aF4ABhvjw64mjOPkw5nv10cSiNTVvpQinhOHEQ",
+      "upstreamUpdated": "2026-12-04T05:59:06.619Z",
+      "rules": 149079,
       "dropped": {}
-    },
-    "domestic": {
-      "source": "non_ip/domestic.conf",
-      "contentHash": "feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw",
-      "upstreamUpdated": "2026-12-03T09:04:02.344Z",
-      "rules": 876,
-      "dropped": {
-        "user-agent": 3
-      }
     }
   }
 }
