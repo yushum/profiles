@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "43e0f17d04af34fcf077cb2535239f6061e42d5c"
+    "headSha": "113b673c49d9cbca97e4d1bcda02b106cc56ca02"
   },
   "files": {
     "reject-drop": {
@@ -39,6 +39,13 @@
         "user-agent": 2,
         "process-name": 3
       }
+    },
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "Wxz0572nIHv-uuTjJfJ2_KOIRMuXwlBkfg0QJ5SAhpY",
+      "upstreamUpdated": "2026-12-04T23:53:08.399Z",
+      "rules": 3526,
+      "dropped": {}
     },
     "cdn": {
       "source": "non_ip/cdn.conf",
@@ -78,6 +85,13 @@
       "contentHash": "ZWtO5VCCTSNOslFb0gEHPRpEJ2dXtrpHIfcSr9rirew",
       "upstreamUpdated": "2026-11-30T09:44:05.910Z",
       "rules": 6,
+      "dropped": {}
+    },
+    "ip-ai": {
+      "source": "ip/ai.conf",
+      "contentHash": "bANjlC102ifCqohE5Hy5699lddpMqCEYcxQWcvxfwUw",
+      "upstreamUpdated": "2026-12-05T06:56:40.955Z",
+      "rules": 593,
       "dropped": {}
     },
     "telegram": {
@@ -216,30 +230,16 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "33bO0EZ07a5CiHHvMgaM9qxhaJLo7SuL_T6woEdmx7U",
-      "upstreamUpdated": "2026-12-05T06:56:40.631Z",
-      "rules": 149228,
-      "dropped": {}
-    },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "Wxz0572nIHv-uuTjJfJ2_KOIRMuXwlBkfg0QJ5SAhpY",
-      "upstreamUpdated": "2026-12-04T23:53:08.399Z",
-      "rules": 3526,
+      "contentHash": "ETRRv6eaxhHQ3u0bghJSarSmxYR8ErdOIuTQQjA-nfI",
+      "upstreamUpdated": "2026-12-05T16:16:05.761Z",
+      "rules": 149398,
       "dropped": {}
     },
     "cdn-domainset": {
       "source": "domainset/cdn.conf",
-      "contentHash": "Pu7k7A-RDdEpm37YQwJDuAiXoPx2yryNs0sc09RGjVc",
-      "upstreamUpdated": "2026-12-05T06:56:41.931Z",
-      "rules": 4701,
-      "dropped": {}
-    },
-    "ip-ai": {
-      "source": "ip/ai.conf",
-      "contentHash": "bANjlC102ifCqohE5Hy5699lddpMqCEYcxQWcvxfwUw",
-      "upstreamUpdated": "2026-12-05T06:56:40.955Z",
-      "rules": 593,
+      "contentHash": "qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s",
+      "upstreamUpdated": "2026-12-05T16:16:06.338Z",
+      "rules": 4704,
       "dropped": {}
     }
   }
