@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "113b673c49d9cbca97e4d1bcda02b106cc56ca02"
+    "headSha": "29005b65d6727d17c4fc30672389fcecaace9e75"
   },
   "files": {
     "reject-drop": {
@@ -11,15 +11,6 @@
       "upstreamUpdated": "2026-11-30T11:18:09.441Z",
       "rules": 31,
       "dropped": {}
-    },
-    "reject": {
-      "source": "non_ip/reject.conf",
-      "contentHash": "u03yVr4ktHCMOR4podtoXQ0HYOJVOeJZGm80BILrtK0",
-      "upstreamUpdated": "2026-12-04T10:54:50.473Z",
-      "rules": 368,
-      "dropped": {
-        "url-regex": 3
-      }
     },
     "reject-no-drop": {
       "source": "non_ip/reject-no-drop.conf",
@@ -40,11 +31,11 @@
         "process-name": 3
       }
     },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "Wxz0572nIHv-uuTjJfJ2_KOIRMuXwlBkfg0QJ5SAhpY",
-      "upstreamUpdated": "2026-12-04T23:53:08.399Z",
-      "rules": 3526,
+    "cdn-domainset": {
+      "source": "domainset/cdn.conf",
+      "contentHash": "qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s",
+      "upstreamUpdated": "2026-12-05T16:16:06.338Z",
+      "rules": 4704,
       "dropped": {}
     },
     "cdn": {
@@ -87,25 +78,11 @@
       "rules": 6,
       "dropped": {}
     },
-    "ip-ai": {
-      "source": "ip/ai.conf",
-      "contentHash": "bANjlC102ifCqohE5Hy5699lddpMqCEYcxQWcvxfwUw",
-      "upstreamUpdated": "2026-12-05T06:56:40.955Z",
-      "rules": 593,
-      "dropped": {}
-    },
     "telegram": {
       "source": "non_ip/telegram.conf",
       "contentHash": "TMYuomGy8dWdWy6zeoPA_VOiQ4tkDMEas0T9jt6fYA4",
       "upstreamUpdated": "2026-11-30T09:44:05.935Z",
       "rules": 15,
-      "dropped": {}
-    },
-    "ip-telegram": {
-      "source": "ip/telegram.conf",
-      "contentHash": "m4nwfeQVBUEMqFes8QCpK8lYP_bF0GXmWzqjOTXMHZs",
-      "upstreamUpdated": "2026-08-13T14:34:35.340Z",
-      "rules": 14,
       "dropped": {}
     },
     "apple-cdn-domainset": {
@@ -163,13 +140,6 @@
       "rules": 18,
       "dropped": {}
     },
-    "download-domainset": {
-      "source": "domainset/download.conf",
-      "contentHash": "znCQ1QYgoT1KcUng9uM8xyKh5TfmcDUpJpUyfhI37rE",
-      "upstreamUpdated": "2026-12-01T14:04:21.547Z",
-      "rules": 1971,
-      "dropped": {}
-    },
     "download": {
       "source": "non_ip/download.conf",
       "contentHash": "fDVJdCjMwVctliFmfI5BfNuwNtrPNgI2n0kMZ8RFdHk",
@@ -214,13 +184,6 @@
         "user-agent": 1
       }
     },
-    "ip-reject": {
-      "source": "ip/reject.conf",
-      "contentHash": "G3cr-4YOivKk4edeIWTPcvhVlXanDacxF-bFLx8KHZ4",
-      "upstreamUpdated": "2026-12-01T06:28:30.300Z",
-      "rules": 779,
-      "dropped": {}
-    },
     "ip-domestic": {
       "source": "ip/domestic.conf",
       "contentHash": "bc7gKQc84D8WEt28MZZXYQ9yvlnKIUJ3JnXpt1iuayE",
@@ -230,16 +193,53 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "ETRRv6eaxhHQ3u0bghJSarSmxYR8ErdOIuTQQjA-nfI",
-      "upstreamUpdated": "2026-12-05T16:16:05.761Z",
-      "rules": 149398,
+      "contentHash": "Cv_9v0CqdIq4IS_YdU-1boUP6y4WdjTPoqXtr_EXyzg",
+      "upstreamUpdated": "2026-12-08T09:15:45.879Z",
+      "rules": 147847,
       "dropped": {}
     },
-    "cdn-domainset": {
-      "source": "domainset/cdn.conf",
-      "contentHash": "qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s",
-      "upstreamUpdated": "2026-12-05T16:16:06.338Z",
-      "rules": 4704,
+    "reject": {
+      "source": "non_ip/reject.conf",
+      "contentHash": "DOBUJmVSh8xWRF9QYAhWhI3oUBqHg6zkqS1pDi7LNWk",
+      "upstreamUpdated": "2026-12-08T07:48:19.327Z",
+      "rules": 375,
+      "dropped": {
+        "url-regex": 3
+      }
+    },
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "OH07R5WhXGzk_ABY-D90Y9UpIGq0sb0oNOE7jVI20qc",
+      "upstreamUpdated": "2026-12-08T05:40:33.824Z",
+      "rules": 3532,
+      "dropped": {}
+    },
+    "ip-ai": {
+      "source": "ip/ai.conf",
+      "contentHash": "msOe674GQx_ghM3Jd7L1M5A3BoAC7Lb1t0ofBnv-L3g",
+      "upstreamUpdated": "2026-12-08T05:40:34.173Z",
+      "rules": 845,
+      "dropped": {}
+    },
+    "ip-telegram": {
+      "source": "ip/telegram.conf",
+      "contentHash": "vuh9TG3PerYchpbmy4HkZvqgVVr2IGBudSPAKiFFqY4",
+      "upstreamUpdated": "2026-12-08T09:22:59.957Z",
+      "rules": 15,
+      "dropped": {}
+    },
+    "download-domainset": {
+      "source": "domainset/download.conf",
+      "contentHash": "gC8BcWdvLb2wL2-jpatxgZ97ALxsIAmedM_-YIRRBpY",
+      "upstreamUpdated": "2026-12-08T07:34:27.372Z",
+      "rules": 1972,
+      "dropped": {}
+    },
+    "ip-reject": {
+      "source": "ip/reject.conf",
+      "contentHash": "UghVTTTNUw0NDO-ZvqAiKdw6EvyzZeRNQ3OlDHr2-YQ",
+      "upstreamUpdated": "2026-12-07T17:03:47.206Z",
+      "rules": 782,
       "dropped": {}
     }
   }
