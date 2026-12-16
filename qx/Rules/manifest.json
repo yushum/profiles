@@ -2,16 +2,9 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "102762a0ad4c6be6c749762bf0eba2ac006d09ae"
+    "headSha": "10ccb71e18961208fdfd985a9e45ffdbe6f8535a"
   },
   "files": {
-    "reject-drop": {
-      "source": "non_ip/reject-drop.conf",
-      "contentHash": "KGmEtnALoQGMXZq9x4SIWUZO2VpEFxZeuE_W3TE-8K8",
-      "upstreamUpdated": "2026-11-30T11:18:09.441Z",
-      "rules": 31,
-      "dropped": {}
-    },
     "reject": {
       "source": "non_ip/reject.conf",
       "contentHash": "DOBUJmVSh8xWRF9QYAhWhI3oUBqHg6zkqS1pDi7LNWk",
@@ -54,6 +47,23 @@
       "rules": 86,
       "dropped": {}
     },
+    "stream": {
+      "source": "non_ip/stream.conf",
+      "contentHash": "2MvMYFpapL4x0va40f1N1knjXeYc_GiS9Xu-lo8HXcA",
+      "upstreamUpdated": "2026-12-14T09:38:09.358Z",
+      "rules": 276,
+      "dropped": {
+        "user-agent": 49,
+        "process-name": 14
+      }
+    },
+    "ip-stream": {
+      "source": "ip/stream.conf",
+      "contentHash": "P0A0fOAJTg-Ui8Sn0AXqsSDCuUSKqBag7tbEdKTia_w",
+      "upstreamUpdated": "2026-12-14T09:38:09.359Z",
+      "rules": 20,
+      "dropped": {}
+    },
     "ai": {
       "source": "non_ip/ai.conf",
       "contentHash": "mlASt2M64Fm0FnXsUziktXyyP2S5pp270dEw5kfQ7gM",
@@ -68,6 +78,13 @@
       "contentHash": "ZWtO5VCCTSNOslFb0gEHPRpEJ2dXtrpHIfcSr9rirew",
       "upstreamUpdated": "2026-11-30T09:44:05.910Z",
       "rules": 6,
+      "dropped": {}
+    },
+    "ip-ai": {
+      "source": "ip/ai.conf",
+      "contentHash": "RPlUKWVSHrnzU-F2nyhFAlmrHGr9XCwpodbCabe0JEs",
+      "upstreamUpdated": "2026-12-11T21:59:44.557Z",
+      "rules": 855,
       "dropped": {}
     },
     "telegram": {
@@ -106,6 +123,15 @@
       "upstreamUpdated": "2026-11-30T09:44:05.910Z",
       "rules": 10,
       "dropped": {}
+    },
+    "microsoft-cdn": {
+      "source": "non_ip/microsoft_cdn.conf",
+      "contentHash": "o2NFnfSbgkrFX1WxP-ANUpagpwLHYOx8CYDasok_3S4",
+      "upstreamUpdated": "2026-12-10T20:55:39.099Z",
+      "rules": 48,
+      "dropped": {
+        "url-regex": 2
+      }
     },
     "microsoft": {
       "source": "non_ip/microsoft.conf",
@@ -181,6 +207,13 @@
         "user-agent": 1
       }
     },
+    "ip-reject": {
+      "source": "ip/reject.conf",
+      "contentHash": "InTl-FJXDGOwMdGmOw-H8U0_BvQnXSg5LzptlibEkfk",
+      "upstreamUpdated": "2026-12-13T06:50:18.315Z",
+      "rules": 781,
+      "dropped": {}
+    },
     "ip-domestic": {
       "source": "ip/domestic.conf",
       "contentHash": "bc7gKQc84D8WEt28MZZXYQ9yvlnKIUJ3JnXpt1iuayE",
@@ -188,58 +221,25 @@
       "rules": 3,
       "dropped": {}
     },
+    "reject-drop": {
+      "source": "non_ip/reject-drop.conf",
+      "contentHash": "Cs7RAGvpMgF4m-lSOvKCdg2nFRqaEuRzbOzKfdFhih0",
+      "upstreamUpdated": "2026-12-16T08:49:23.004Z",
+      "rules": 32,
+      "dropped": {}
+    },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "KIDQe3xmr_Ai2rj-MtcoFIm9Plxk63kWFLYMlCismd8",
-      "upstreamUpdated": "2026-12-14T09:38:09.351Z",
-      "rules": 146938,
+      "contentHash": "CcPxJKjKU22aQNlyQxBxJn1O0yNwAV5UOqyVVzncPMw",
+      "upstreamUpdated": "2026-12-16T16:00:01.668Z",
+      "rules": 151449,
       "dropped": {}
     },
     "speedtest": {
       "source": "domainset/speedtest.conf",
-      "contentHash": "EarL5cVZiQwCf4bblgX-92BtXIU-kvXrGI7G2KtfzhM",
-      "upstreamUpdated": "2026-12-13T06:50:18.316Z",
-      "rules": 3565,
-      "dropped": {}
-    },
-    "stream": {
-      "source": "non_ip/stream.conf",
-      "contentHash": "2MvMYFpapL4x0va40f1N1knjXeYc_GiS9Xu-lo8HXcA",
-      "upstreamUpdated": "2026-12-14T09:38:09.358Z",
-      "rules": 276,
-      "dropped": {
-        "user-agent": 49,
-        "process-name": 14
-      }
-    },
-    "ip-stream": {
-      "source": "ip/stream.conf",
-      "contentHash": "P0A0fOAJTg-Ui8Sn0AXqsSDCuUSKqBag7tbEdKTia_w",
-      "upstreamUpdated": "2026-12-14T09:38:09.359Z",
-      "rules": 20,
-      "dropped": {}
-    },
-    "ip-ai": {
-      "source": "ip/ai.conf",
-      "contentHash": "RPlUKWVSHrnzU-F2nyhFAlmrHGr9XCwpodbCabe0JEs",
-      "upstreamUpdated": "2026-12-11T21:59:44.557Z",
-      "rules": 855,
-      "dropped": {}
-    },
-    "microsoft-cdn": {
-      "source": "non_ip/microsoft_cdn.conf",
-      "contentHash": "o2NFnfSbgkrFX1WxP-ANUpagpwLHYOx8CYDasok_3S4",
-      "upstreamUpdated": "2026-12-10T20:55:39.099Z",
-      "rules": 48,
-      "dropped": {
-        "url-regex": 2
-      }
-    },
-    "ip-reject": {
-      "source": "ip/reject.conf",
-      "contentHash": "InTl-FJXDGOwMdGmOw-H8U0_BvQnXSg5LzptlibEkfk",
-      "upstreamUpdated": "2026-12-13T06:50:18.315Z",
-      "rules": 781,
+      "contentHash": "ZJ5L6qEGbdOyHUTUMLXneCQHK4HHhHqnW85jxGcOqBk",
+      "upstreamUpdated": "2026-12-16T08:01:13.334Z",
+      "rules": 3567,
       "dropped": {}
     }
   }
