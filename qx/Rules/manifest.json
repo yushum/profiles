@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "d6b31b459b0c660e901a386f5fbbd64c59dfca46"
+    "headSha": "4e354535da5f65ece23e562b2cbe07b15b2ce7dc"
   },
   "files": {
     "reject-drop": {
@@ -10,13 +10,6 @@
       "contentHash": "an9MHw8LetshoGgcaMcoXFnt3Aa1ZkBxbH-7uoYmTGo",
       "upstreamUpdated": "2026-12-17T15:29:00.441Z",
       "rules": 31,
-      "dropped": {}
-    },
-    "reject-domainset": {
-      "source": "domainset/reject.conf",
-      "contentHash": "zYkEptJQoKuOSdSwAKpItce81XLrUCuuzGipVwgbjK4",
-      "upstreamUpdated": "2026-12-17T15:29:06.591Z",
-      "rules": 151653,
       "dropped": {}
     },
     "reject": {
@@ -46,13 +39,6 @@
         "user-agent": 2,
         "process-name": 3
       }
-    },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "qbEjTmIud_qBtqhlQiDcJ8v4avrihDZRgdE9PwwlHhs",
-      "upstreamUpdated": "2026-12-17T15:29:00.902Z",
-      "rules": 3567,
-      "dropped": {}
     },
     "cdn-domainset": {
       "source": "domainset/cdn.conf",
@@ -240,6 +226,20 @@
       "contentHash": "ffXLbo4I2B8DQKqKBL2URyiMp7J3KDFdWNVaC8ZcCH4",
       "upstreamUpdated": "2026-12-17T15:29:00.468Z",
       "rules": 2,
+      "dropped": {}
+    },
+    "reject-domainset": {
+      "source": "domainset/reject.conf",
+      "contentHash": "aNudlFp5MuFzAJSJs-SYSHx1j4oCKapxEtNnZ6o9X4c",
+      "upstreamUpdated": "2026-12-18T06:59:58.934Z",
+      "rules": 151665,
+      "dropped": {}
+    },
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "vwkJO5XFTEji1eS-fcjm6sLgW2ZBvIOa-u0yW_kSiKY",
+      "upstreamUpdated": "2026-12-17T21:11:02.579Z",
+      "rules": 3570,
       "dropped": {}
     }
   }
