@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "4e354535da5f65ece23e562b2cbe07b15b2ce7dc"
+    "headSha": "6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8"
   },
   "files": {
     "reject-drop": {
@@ -186,15 +186,6 @@
       "rules": 49,
       "dropped": {}
     },
-    "domestic": {
-      "source": "non_ip/domestic.conf",
-      "contentHash": "4u3urknLCigc483jQ8VYZVIqTdPvqRmA2-VTWwZ6XK8",
-      "upstreamUpdated": "2026-12-17T15:29:00.514Z",
-      "rules": 875,
-      "dropped": {
-        "user-agent": 3
-      }
-    },
     "direct": {
       "source": "non_ip/direct.conf",
       "contentHash": "piYTExLdIm0MYkGC2FdC-yZATuwpC_lerQidLXpsumk",
@@ -230,17 +221,26 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "aNudlFp5MuFzAJSJs-SYSHx1j4oCKapxEtNnZ6o9X4c",
-      "upstreamUpdated": "2026-12-18T06:59:58.934Z",
-      "rules": 151665,
+      "contentHash": "-LXix8Cwa5d4eAhrS9bwwoLY6pdzDxoyVkerAJtIiHU",
+      "upstreamUpdated": "2026-12-23T08:22:31.489Z",
+      "rules": 152321,
       "dropped": {}
     },
     "speedtest": {
       "source": "domainset/speedtest.conf",
-      "contentHash": "vwkJO5XFTEji1eS-fcjm6sLgW2ZBvIOa-u0yW_kSiKY",
-      "upstreamUpdated": "2026-12-17T21:11:02.579Z",
-      "rules": 3570,
+      "contentHash": "jR92QplwaJPCMhEdHlda_7nQApOWjmOO70wuPLcJuNE",
+      "upstreamUpdated": "2026-12-22T21:55:50.185Z",
+      "rules": 3577,
       "dropped": {}
+    },
+    "domestic": {
+      "source": "non_ip/domestic.conf",
+      "contentHash": "29g_gqWOdudfuDBfjDpRBU71GO_dFJPsrMzidGElJiM",
+      "upstreamUpdated": "2026-12-23T08:22:26.171Z",
+      "rules": 878,
+      "dropped": {
+        "user-agent": 3
+      }
     }
   }
 }
