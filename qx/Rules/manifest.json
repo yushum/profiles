@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8"
+    "headSha": "e0b9b38c27c4e2aa4940f6734bc986897a1560c6"
   },
   "files": {
     "reject-drop": {
@@ -40,6 +40,13 @@
         "process-name": 3
       }
     },
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "jR92QplwaJPCMhEdHlda_7nQApOWjmOO70wuPLcJuNE",
+      "upstreamUpdated": "2026-12-22T21:55:50.185Z",
+      "rules": 3577,
+      "dropped": {}
+    },
     "cdn-domainset": {
       "source": "domainset/cdn.conf",
       "contentHash": "8hWworXUeN3u-Ba3Rl1jjkG5FSD6ULtqKpbQvPOx9DA",
@@ -70,15 +77,6 @@
       "upstreamUpdated": "2026-12-17T15:29:00.179Z",
       "rules": 19,
       "dropped": {}
-    },
-    "ai": {
-      "source": "non_ip/ai.conf",
-      "contentHash": "VUQ_NvHeJnFmRpa_Hb34kv5LP8GAPjVtuUemGcnv-sM",
-      "upstreamUpdated": "2026-12-17T15:29:00.414Z",
-      "rules": 59,
-      "dropped": {
-        "url-regex": 1
-      }
     },
     "apple-intelligence": {
       "source": "non_ip/apple_intelligence.conf",
@@ -186,6 +184,15 @@
       "rules": 49,
       "dropped": {}
     },
+    "domestic": {
+      "source": "non_ip/domestic.conf",
+      "contentHash": "29g_gqWOdudfuDBfjDpRBU71GO_dFJPsrMzidGElJiM",
+      "upstreamUpdated": "2026-12-23T08:22:26.171Z",
+      "rules": 878,
+      "dropped": {
+        "user-agent": 3
+      }
+    },
     "direct": {
       "source": "non_ip/direct.conf",
       "contentHash": "piYTExLdIm0MYkGC2FdC-yZATuwpC_lerQidLXpsumk",
@@ -221,25 +228,18 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "-LXix8Cwa5d4eAhrS9bwwoLY6pdzDxoyVkerAJtIiHU",
-      "upstreamUpdated": "2026-12-23T08:22:31.489Z",
-      "rules": 152321,
+      "contentHash": "mqa7DfPNsXV5uLgwG_F6AlNylWplpGrAvyJWyR7ZJdM",
+      "upstreamUpdated": "2026-12-23T12:21:30.188Z",
+      "rules": 152265,
       "dropped": {}
     },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "jR92QplwaJPCMhEdHlda_7nQApOWjmOO70wuPLcJuNE",
-      "upstreamUpdated": "2026-12-22T21:55:50.185Z",
-      "rules": 3577,
-      "dropped": {}
-    },
-    "domestic": {
-      "source": "non_ip/domestic.conf",
-      "contentHash": "29g_gqWOdudfuDBfjDpRBU71GO_dFJPsrMzidGElJiM",
-      "upstreamUpdated": "2026-12-23T08:22:26.171Z",
-      "rules": 878,
+    "ai": {
+      "source": "non_ip/ai.conf",
+      "contentHash": "7EJMO6uRIU-3-aG2ibcPsR3pN2UtFycSaEPg9DZ2E70",
+      "upstreamUpdated": "2026-12-23T11:20:44.882Z",
+      "rules": 60,
       "dropped": {
-        "user-agent": 3
+        "url-regex": 1
       }
     }
   }
