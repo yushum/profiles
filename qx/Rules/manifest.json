@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "e0b9b38c27c4e2aa4940f6734bc986897a1560c6"
+    "headSha": "3bc445468a464fa053597723f87e7747972a81dd"
   },
   "files": {
     "reject-drop": {
@@ -40,20 +40,6 @@
         "process-name": 3
       }
     },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "jR92QplwaJPCMhEdHlda_7nQApOWjmOO70wuPLcJuNE",
-      "upstreamUpdated": "2026-12-22T21:55:50.185Z",
-      "rules": 3577,
-      "dropped": {}
-    },
-    "cdn-domainset": {
-      "source": "domainset/cdn.conf",
-      "contentHash": "8hWworXUeN3u-Ba3Rl1jjkG5FSD6ULtqKpbQvPOx9DA",
-      "upstreamUpdated": "2026-12-17T15:29:00.687Z",
-      "rules": 4703,
-      "dropped": {}
-    },
     "cdn": {
       "source": "non_ip/cdn.conf",
       "contentHash": "FapLvrLKiDszSlWZqY9f-wO4U2qTlkhf-h-ltaOPJCs",
@@ -77,6 +63,15 @@
       "upstreamUpdated": "2026-12-17T15:29:00.179Z",
       "rules": 19,
       "dropped": {}
+    },
+    "ai": {
+      "source": "non_ip/ai.conf",
+      "contentHash": "7EJMO6uRIU-3-aG2ibcPsR3pN2UtFycSaEPg9DZ2E70",
+      "upstreamUpdated": "2026-12-23T11:20:44.882Z",
+      "rules": 60,
+      "dropped": {
+        "url-regex": 1
+      }
     },
     "apple-intelligence": {
       "source": "non_ip/apple_intelligence.conf",
@@ -228,19 +223,24 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "mqa7DfPNsXV5uLgwG_F6AlNylWplpGrAvyJWyR7ZJdM",
-      "upstreamUpdated": "2026-12-23T12:21:30.188Z",
-      "rules": 152265,
+      "contentHash": "bUOb9INMNCVHUqZSg5W94ThupVZbCLaVMOSRBj5_aFA",
+      "upstreamUpdated": "2026-12-24T14:25:52.264Z",
+      "rules": 152150,
       "dropped": {}
     },
-    "ai": {
-      "source": "non_ip/ai.conf",
-      "contentHash": "7EJMO6uRIU-3-aG2ibcPsR3pN2UtFycSaEPg9DZ2E70",
-      "upstreamUpdated": "2026-12-23T11:20:44.882Z",
-      "rules": 60,
-      "dropped": {
-        "url-regex": 1
-      }
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "Sg5hO41vI0IjLDst8vtKTfaAzV6jZrDcEGdbrKTFm8g",
+      "upstreamUpdated": "2026-12-23T21:55:19.998Z",
+      "rules": 3616,
+      "dropped": {}
+    },
+    "cdn-domainset": {
+      "source": "domainset/cdn.conf",
+      "contentHash": "jVhKo7Rt7_3Wa9oHVWbu9BQS4ipivksy0aFsjtCjqaA",
+      "upstreamUpdated": "2026-12-24T12:55:00.849Z",
+      "rules": 4704,
+      "dropped": {}
     }
   }
 }
