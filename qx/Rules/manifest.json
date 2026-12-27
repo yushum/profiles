@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "f65116241954013f67975cd347f4fd9082cc5317"
+    "headSha": "694b5277df975b15c502479241c5eaaf30f05860"
   },
   "files": {
     "reject-drop": {
@@ -10,13 +10,6 @@
       "contentHash": "an9MHw8LetshoGgcaMcoXFnt3Aa1ZkBxbH-7uoYmTGo",
       "upstreamUpdated": "2026-12-17T15:29:00.441Z",
       "rules": 31,
-      "dropped": {}
-    },
-    "reject-domainset": {
-      "source": "domainset/reject.conf",
-      "contentHash": "JexlO5AiZpY1pfWlueKc_fecUN0M9kTh9DPtc_Zb1tQ",
-      "upstreamUpdated": "2026-12-26T15:44:42.918Z",
-      "rules": 152571,
       "dropped": {}
     },
     "reject": {
@@ -46,20 +39,6 @@
         "user-agent": 2,
         "process-name": 3
       }
-    },
-    "speedtest": {
-      "source": "domainset/speedtest.conf",
-      "contentHash": "3t3GySXg6AEBur75Myiri5A_JjFoB_6pdeMDufRHW-M",
-      "upstreamUpdated": "2026-12-24T21:57:49.971Z",
-      "rules": 3617,
-      "dropped": {}
-    },
-    "cdn-domainset": {
-      "source": "domainset/cdn.conf",
-      "contentHash": "DNbNDEkfaDHZWUTTw1JH2Sd6Jk5SaA4QVnnz7ELI6ZI",
-      "upstreamUpdated": "2026-12-26T15:44:36.868Z",
-      "rules": 4707,
-      "dropped": {}
     },
     "cdn": {
       "source": "non_ip/cdn.conf",
@@ -200,15 +179,6 @@
       "rules": 49,
       "dropped": {}
     },
-    "domestic": {
-      "source": "non_ip/domestic.conf",
-      "contentHash": "9kCld5VnbFL0QyMjsB1musxTjqME5ygVvF9KYua1NVs",
-      "upstreamUpdated": "2026-12-26T15:44:36.710Z",
-      "rules": 880,
-      "dropped": {
-        "user-agent": 3
-      }
-    },
     "direct": {
       "source": "non_ip/direct.conf",
       "contentHash": "piYTExLdIm0MYkGC2FdC-yZATuwpC_lerQidLXpsumk",
@@ -241,6 +211,36 @@
       "upstreamUpdated": "2026-12-17T15:29:00.468Z",
       "rules": 2,
       "dropped": {}
+    },
+    "reject-domainset": {
+      "source": "domainset/reject.conf",
+      "contentHash": "i6NSDTP1ppjlzc1--9XoLvBke8KaW-boyZsJmPRgcIE",
+      "upstreamUpdated": "2026-12-27T11:50:18.859Z",
+      "rules": 152683,
+      "dropped": {}
+    },
+    "speedtest": {
+      "source": "domainset/speedtest.conf",
+      "contentHash": "ouu9d5uE-isIW5kqJP5NB92cOkpy0lMB16Tr0KvHLTQ",
+      "upstreamUpdated": "2026-12-26T20:50:17.109Z",
+      "rules": 3619,
+      "dropped": {}
+    },
+    "cdn-domainset": {
+      "source": "domainset/cdn.conf",
+      "contentHash": "rkJocqNrHKH5fDi0jMaRJR1aNMNJQtkhteppB373rbw",
+      "upstreamUpdated": "2026-12-27T10:35:05.782Z",
+      "rules": 4711,
+      "dropped": {}
+    },
+    "domestic": {
+      "source": "non_ip/domestic.conf",
+      "contentHash": "ANhRr3pb8auRBbkNuJ823iXX6yCHTB4GSNNgfx-z1BM",
+      "upstreamUpdated": "2026-12-27T10:35:04.729Z",
+      "rules": 925,
+      "dropped": {
+        "user-agent": 3
+      }
     }
   }
 }
