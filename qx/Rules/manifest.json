@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "694b5277df975b15c502479241c5eaaf30f05860"
+    "headSha": "00fe0f873233e43ff445dcb42ec1784f137307f9"
   },
   "files": {
     "reject-drop": {
@@ -156,13 +156,6 @@
       "rules": 17,
       "dropped": {}
     },
-    "download-domainset": {
-      "source": "domainset/download.conf",
-      "contentHash": "jdt03Ak6z7UcIF5xn8ixh2qUkTZKO9SmdrDDQUSaSac",
-      "upstreamUpdated": "2026-12-26T15:44:36.885Z",
-      "rules": 1970,
-      "dropped": {}
-    },
     "download": {
       "source": "non_ip/download.conf",
       "contentHash": "Gdznd2uipRPyDJlj6hOGlAxTeNUdPy-WACH2qhYL3YU",
@@ -214,30 +207,37 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "i6NSDTP1ppjlzc1--9XoLvBke8KaW-boyZsJmPRgcIE",
-      "upstreamUpdated": "2026-12-27T11:50:18.859Z",
-      "rules": 152683,
+      "contentHash": "O-bNuRhQvT_1U_jeJdR1_CWltvfxDM5ALcBCT1QvY9A",
+      "upstreamUpdated": "2026-12-30T15:24:27.555Z",
+      "rules": 156574,
       "dropped": {}
     },
     "speedtest": {
       "source": "domainset/speedtest.conf",
-      "contentHash": "ouu9d5uE-isIW5kqJP5NB92cOkpy0lMB16Tr0KvHLTQ",
-      "upstreamUpdated": "2026-12-26T20:50:17.109Z",
-      "rules": 3619,
+      "contentHash": "RwlIQhJlLPdlSJtvVdOuVb84K1MQnCv4bPQ_v5hSH_A",
+      "upstreamUpdated": "2026-12-29T22:41:55.072Z",
+      "rules": 3622,
       "dropped": {}
     },
     "cdn-domainset": {
       "source": "domainset/cdn.conf",
-      "contentHash": "rkJocqNrHKH5fDi0jMaRJR1aNMNJQtkhteppB373rbw",
-      "upstreamUpdated": "2026-12-27T10:35:05.782Z",
-      "rules": 4711,
+      "contentHash": "6GqF4LVPLGnswwqjUqPhZD5GbpDbWF4XeFnc8mDJ828",
+      "upstreamUpdated": "2026-12-30T15:24:19.783Z",
+      "rules": 4712,
+      "dropped": {}
+    },
+    "download-domainset": {
+      "source": "domainset/download.conf",
+      "contentHash": "SQqGqw98pN_ExL_rqxmQyEuV2iOFQ4ebDREMA-dioXA",
+      "upstreamUpdated": "2026-12-30T15:24:19.795Z",
+      "rules": 1970,
       "dropped": {}
     },
     "domestic": {
       "source": "non_ip/domestic.conf",
-      "contentHash": "ANhRr3pb8auRBbkNuJ823iXX6yCHTB4GSNNgfx-z1BM",
-      "upstreamUpdated": "2026-12-27T10:35:04.729Z",
-      "rules": 925,
+      "contentHash": "mrJ8VT-IwMoFJ9JRab8vwSF8ATBlDBJdoFpHAYFkOqg",
+      "upstreamUpdated": "2026-12-30T15:43:53.543Z",
+      "rules": 930,
       "dropped": {
         "user-agent": 3
       }
