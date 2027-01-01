@@ -2,7 +2,7 @@
   "converterVersion": 2,
   "upstream": {
     "repo": "https://github.com/SukkaW/Surge",
-    "headSha": "a4a5e43b54e804273ed3747055bef11e12bcaef2"
+    "headSha": "8b9335a88c45a5e06550ea4317c19938286dfc24"
   },
   "files": {
     "reject-drop": {
@@ -115,15 +115,6 @@
       "rules": 159,
       "dropped": {}
     },
-    "apple-services": {
-      "source": "non_ip/apple_services.conf",
-      "contentHash": "zZXufpKjGKf_ZK72WDunPzYVWBuwJcNP5SOwxVZb14I",
-      "upstreamUpdated": "2026-12-17T15:29:00.421Z",
-      "rules": 17,
-      "dropped": {
-        "process-name": 8
-      }
-    },
     "apple-cn": {
       "source": "non_ip/apple_cn.conf",
       "contentHash": "lcJD5O10AhC_e5xuT6DiNHtdGFkJp4vZgMgPKu6ncR4",
@@ -230,17 +221,26 @@
     },
     "reject-domainset": {
       "source": "domainset/reject.conf",
-      "contentHash": "M6nslfhrAJ5RKIQ9tXhEbUgOXsbG4_Dy_GQ6PVRRR8U",
-      "upstreamUpdated": "2026-12-31T13:58:03.983Z",
-      "rules": 156586,
+      "contentHash": "OszyB_nbIum934ZvrnONwkI2Yw79Q57Eqpe_OWu1PoI",
+      "upstreamUpdated": "2027-01-01T13:42:34.546Z",
+      "rules": 156799,
       "dropped": {}
     },
     "speedtest": {
       "source": "domainset/speedtest.conf",
-      "contentHash": "wYPy3N0HF33FaXiJEebYCIVx3mPtO3WVhcnspEP9Jag",
-      "upstreamUpdated": "2026-12-30T22:45:51.604Z",
-      "rules": 3623,
+      "contentHash": "NtZxNDnMyeI_ojqWHk5aX_uP7CuOXHmIdr6YRbguwhE",
+      "upstreamUpdated": "2026-12-31T22:39:07.103Z",
+      "rules": 3626,
       "dropped": {}
+    },
+    "apple-services": {
+      "source": "non_ip/apple_services.conf",
+      "contentHash": "qkwBI046tqrsXEpz65ebq3jeKqFFT8Kt4FC3EYU6Gdg",
+      "upstreamUpdated": "2027-01-01T12:19:27.341Z",
+      "rules": 21,
+      "dropped": {
+        "process-name": 8
+      }
     }
   }
 }
